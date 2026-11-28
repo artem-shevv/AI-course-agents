@@ -1,0 +1,48 @@
+{
+  "short": {
+    "attempts": 30,
+    "tasks": 10,
+    "repeats": 3,
+    "passed": 20,
+    "pass_at_1": 0.6666666666666666,
+    "pass_pow_3": 0.5,
+    "tool_correct": 21,
+    "tool_accuracy": 0.7,
+    "wilson_95": [
+      0.5212421254128504,
+      0.8333525173175619
+    ],
+    "mean_input_tokens": 6075.933333333333,
+    "mean_output_tokens": 291.53333333333336,
+    "mean_total_tokens": 6367.466666666666,
+    "mean_steps": 3.533333333333333,
+    "mean_cost_rub": 0.008012822,
+    "cost_rub": 0.24038466
+  },
+  "full": {
+    "attempts": 30,
+    "tasks": 10,
+    "repeats": 3,
+    "passed": 25,
+    "pass_at_1": 0.8333333333333334,
+    "pass_pow_3": 0.8,
+    "tool_correct": 25,
+    "tool_accuracy": 0.8333333333333334,
+    "wilson_95": [
+      0.6643564949358398,
+      0.9266345762815145
+    ],
+    "mean_input_tokens": 6388.533333333334,
+    "mean_output_tokens": 245.43333333333334,
+    "mean_total_tokens": 6633.966666666666,
+    "mean_steps": 3,
+    "mean_cost_rub": 0.007350366,
+    "cost_rub": 0.22051098
+  },
+  "method": {
+    "pass_at_1": "successes / all attempts",
+    "pass_pow_3": "tasks with all n successes / tasks",
+    "wilson": "95% interval on tool+argument correctness, unit=attempt",
+    "note": "Repeated tasks are dependent; descriptive intervals, not proof of superiority."
+  }
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+# Снимок и оригиналы хешируются побайтово, без преобразования перевода строк.
+week2/practice/data/rostov_poi.json -text
+course_materials/** -text
+week2/assignment.md -text
+week2/practice/sdk_tasks.py -text
+week2/practice/week02_agents.ipynb -text

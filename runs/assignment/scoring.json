@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "sha256": "92aa958c5d6751a007ac9f61a5b98f1aca143018657784d1d69575e160fd0f50",
+  "rule": "Required calls in dependency order; schema-valid task-related support lookups allowed for all cases. Wrong filters and failed tool calls remain errors.",
+  "source": "Original JSONL observations and original grades are immutable; results.json is rescored offline."
+}

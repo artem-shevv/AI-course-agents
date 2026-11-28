@@ -1,0 +1,23 @@
+[project]
+name = "rostov-agents-course"
+version = "0.1.0"
+description = "Практика курса «Агентный ИИ: теория и инженерия»"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "openai-agents>=0.22,<1",
+    "openai>=3,<4",
+    "pydantic>=2,<3",
+    "python-dotenv>=1,<2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6,<8",
+    "nbclient>=0.10,<1",
+    "nbformat>=5,<6",
+    "pytest>=8,<10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "week2/practice"]

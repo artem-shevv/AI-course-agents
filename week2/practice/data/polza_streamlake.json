@@ -1,0 +1,82 @@
+{
+  "retrieved_at": "2026-11-28T15:16:03.910271+00:00",
+  "source": "https://polza.ai/api/v1/models/deepseek/deepseek-v4-flash",
+  "model": "deepseek/deepseek-v4-flash",
+  "provider": "streamlake/fp8",
+  "pricing": {
+    "prompt_per_million": "3.29172480",
+    "completion_per_million": "6.58344960",
+    "input_cache_read_per_million": "0.65834496",
+    "currency": "RUB"
+  },
+  "capabilities": {
+    "tools": {
+      "status": "supported",
+      "verified_at": null
+    },
+    "tool_choice_required": {
+      "status": "rejected",
+      "verified_at": null
+    },
+    "tool_choice_function": {
+      "status": "rejected",
+      "verified_at": null
+    },
+    "tool_choice_none": {
+      "status": "rejected",
+      "verified_at": null
+    },
+    "json_object": {
+      "status": "supported",
+      "verified_at": null
+    },
+    "json_schema_strict": {
+      "status": "supported",
+      "verified_at": null
+    },
+    "reasoning_toggle": {
+      "status": "supported",
+      "verified_at": null
+    },
+    "reasoning_effort": {
+      "status": "supported",
+      "values": [
+        "xhigh",
+        "high",
+        "none"
+      ],
+      "verified_at": null
+    },
+    "input_image": {
+      "status": "rejected",
+      "verified_at": null
+    },
+    "input_pdf": {
+      "status": "rejected",
+      "verified_at": null
+    },
+    "prompt_cache_implicit": {
+      "status": "supported",
+      "verified_at": null
+    },
+    "native_web_search": {
+      "status": "rejected",
+      "verified_at": null
+    }
+  },
+  "supported_parameters": [
+    "reasoning",
+    "include_reasoning",
+    "response_format",
+    "tools",
+    "tool_choice",
+    "logprobs",
+    "top_logprobs",
+    "structured_outputs",
+    "max_tokens",
+    "temperature",
+    "top_p",
+    "stop",
+    "reasoning_effort"
+  ]
+}

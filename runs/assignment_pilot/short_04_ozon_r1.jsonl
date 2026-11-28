@@ -1,0 +1,1 @@
+{"time": "2026-11-28T22:36:39.794536+00:00", "event": "start", "question": "Найди первые 3 пункта выдачи бренда Ozon в Ростове по id.", "variant": "short", "max_steps": 6, "model": "deepseek/deepseek-v4-flash", "requested_provider": "streamlake/fp8", "allow_fallbacks": false}

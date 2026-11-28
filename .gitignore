@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+week2/practice/poi.sqlite
+week2/practice/*.sqlite-journal
+week2/practice/lab_sessions.sqlite*
+.verification/
+# Локальный помощник публикации не относится к лабораторной.
+scripts/github_repository.py

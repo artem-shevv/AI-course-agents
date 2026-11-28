@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/myurushkin/ai_course_mmcs",
+  "commit": "828726f95ffc6433e046c975b4f45ab78c67e33b",
+  "sha256": {
+    "README.md": "503ce0b8b60824a27d9fbdd42b6d047d25a0002516963e179165f066d4ee18cd",
+    "readings.md": "862b6b6337c603af918913dfbf88e80e99e498c4d37befe73115253089611833",
+    "week2/assignment.md": "61c1c2da490fb36b913e9f53fbee3013dee67c22be5c56cd31147c26fac29c5b",
+    "week2/practice/week02_agents.ipynb": "2565387f3396a4edb5f19f1d1dd7350222b72ff3888850834ce856b226e2f0fb",
+    "week2/practice/sdk_tasks.py": "86b78618ac556fd035787c676987f446cc20911b1f19ccae6bf700dd56a18566"
+  }
+}

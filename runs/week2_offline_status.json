@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-28T15:21:21.820992+00:00",
+  "mode": "offline",
+  "model": "deepseek/deepseek-v4-flash",
+  "provider": "streamlake/fp8",
+  "allow_fallbacks": false,
+  "through": 10,
+  "passed_teacher_checks": [],
+  "error": null,
+  "notebook": "week2\\practice\\week02_agents.ipynb"
+}
